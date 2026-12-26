@@ -20,7 +20,7 @@ import {
 const navigation = [
   {
     section: "Overview",
-    items: [{ name: "Dashboard", path: "/", icon: LayoutDashboard }],
+    items: [{ name: "Dashboard", path: "/Dashboard", icon: LayoutDashboard }],
   },
   {
     section: "Operations",

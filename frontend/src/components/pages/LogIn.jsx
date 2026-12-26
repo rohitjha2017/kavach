@@ -13,25 +13,28 @@ export default function LogIn() {
   const [remember, setRemember] = useState(false);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
-
   const handleSubmit = async (e) => {
-    e.preventDefault();
-    if (!officerId.trim() || !password) {
-      setError("Enter your Officer ID and password.");
-      return;
-    }
-    setError("");
-    setLoading(true);
-    try {
-      // TODO: replace with your real authentication call
-      await new Promise((r) => setTimeout(r, 600));
-      navigate("/");
-    } catch {
-      setError("Login failed. Check your credentials and try again.");
-    } finally {
-      setLoading(false);
-    }
-  };
+  e.preventDefault();
+
+  if (!officerId.trim() || !password) {
+    setError("Enter your Officer ID and password.");
+    return;
+  }
+
+  setError("");
+  setLoading(true);
+
+  try {
+    await new Promise((r) => setTimeout(r, 600));
+
+    navigate("/dashboard", { replace: true });
+
+  } catch {
+    setError("Login failed. Check your credentials and try again.");
+  } finally {
+    setLoading(false);
+  }
+};
 
   return (
     <div className="min-h-screen bg-[#0b0b0c] text-[#e4e4e7] flex items-center justify-center px-6 py-12">
