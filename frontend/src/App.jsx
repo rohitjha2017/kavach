@@ -7,6 +7,11 @@ import Dashboard from "./components/pages/Dashboard.jsx";
 import LogIn from "./components/pages/LogIn.jsx";
 import Register from "./components/pages/Register.jsx";
 import Landing from "./components/pages/Landing.jsx";
+import Incident from "./components/pages/operations/Incident.jsx";
+import CaseManagement from "./components/pages/operations/CaseManagement.jsx";
+import CrimeMap from "./components/pages/operations/CrimeMap.jsx";
+
+
 
 function Placeholder({ title }) {
   return (
@@ -46,11 +51,11 @@ function App() {
 
           <Route path="/dashboard" element={<Dashboard />} />
 
-          <Route path="/incidents" element={<Placeholder title="Incidents" />} />
+          <Route path="incidents" element={<Incident />} />
 
-          <Route path="/cases" element={<Placeholder title="Case Management" />} />
+          <Route path="cases" element={<CaseManagement />} />
 
-          <Route path="/map" element={<Placeholder title="Crime Map" />} />
+          <Route path="map" element={<CrimeMap />} />
 
           <Route path="/analytics" element={<Placeholder title="Analytics" />} />
 
@@ -59,6 +64,7 @@ function App() {
           <Route path="/officers" element={<Placeholder title="Officers" />} />
 
           <Route path="/settings" element={<Placeholder title="Settings" />} />
+
 
         </Route>
 
