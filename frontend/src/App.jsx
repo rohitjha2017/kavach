@@ -10,6 +10,8 @@ import Landing from "./components/pages/Landing.jsx";
 import Incident from "./components/pages/operations/Incident.jsx";
 import CaseManagement from "./components/pages/operations/CaseManagement.jsx";
 import CrimeMap from "./components/pages/operations/CrimeMap.jsx";
+import Setting from "./components/pages/Setting";
+import Officers from "./components/pages/Officer.jsx";
 
 
 
@@ -61,9 +63,10 @@ function App() {
 
           <Route path="/intelligence" element={<Placeholder title="AI Intelligence" />} />
 
-          <Route path="/officers" element={<Placeholder title="Officers" />} />
+          
 
-          <Route path="/settings" element={<Placeholder title="Settings" />} />
+          <Route path="/settings" element={<Setting />} />
+          <Route path="officers" element={<Officers />} />
 
 
         </Route>
